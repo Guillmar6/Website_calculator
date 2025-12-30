@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="scripts/mainScript.js"></script>
+    <link rel="stylesheet" href="styles/mainPage.css">
+    <title>Document</title>
+</head>
+<body>
+    <input type="checkbox" id="menu-toggle" hidden>
+    <div class="open-btn"><label for="menu-toggle">||| Menu</label></div>
+    <div class="calc-layout">
+        <div class="calculator">
+            <input id="display" readonly>
+            <div class="btn-layout">
+                <button class="ope-btn" onclick="addToDisplay('+')">+</button>
+                <button class="num-btn" onclick="addToDisplay('7')">7</button>
+                <button class="num-btn" onclick="addToDisplay('8')">8</button>
+                <button class="num-btn" onclick="addToDisplay('9')">9</button>
+                <button class="ope-btn" onclick="addToDisplay('-')">-</button>
+                <button class="num-btn" onclick="addToDisplay('4')">4</button>
+                <button class="num-btn" onclick="addToDisplay('5')">5</button>
+                <button class="num-btn" onclick="addToDisplay('6')">6</button>
+                <button class="ope-btn" onclick="addToDisplay('/')">/</button>
+                <button class="num-btn" onclick="addToDisplay('1')">1</button>
+                <button class="num-btn" onclick="addToDisplay('2')">2</button>
+                <button class="num-btn" onclick="addToDisplay('3')">3</button>
+                <button class="ope-btn" onclick="addToDisplay('*')">*</button>
+                <button class="num-btn" onclick="addToDisplay('0')">0</button>
+                <button class="num-btn" onclick="addToDisplay('.')">.</button>
+                <button class="num-btn" onclick="equalDisplay()">=</button>
+                <button class="ope-btn" onclick="clearDisplay()">C</button>
+            </div>
+        </div>
+    </div>
+    <label for="menu-toggle" class="overlay"></label>
+    <div class="side-menu">
+        <label for="menu-toggle">X</label>
+        <h2>Menu</h2>
+        <a href="">Home</a>
+        <a href="">Profile</a>
+        <a href="">Settings</a>
+    </div>
+</body>
+</html>
